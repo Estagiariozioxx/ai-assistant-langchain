@@ -2,6 +2,12 @@
 
 Assistente de IA inteligente que utiliza **LangChain** e **OpenAI** para responder perguntas do usuário, decidindo automaticamente quando usar ferramentas (calculadora e previsão do tempo) ou responder diretamente.
 
+## 🌐 Aplicação em Produção
+
+**Teste a aplicação online:** [https://prodaiassisten-production.up.railway.app/](https://prodaiassisten-production.up.railway.app/)
+
+> ⚠️ **Nota:** A aplicação estará disponível até esgotarem os créditos da chave da OpenAI.
+
 ## 🎯 Funcionalidades
 
 - **Chat inteligente**: Responde perguntas gerais de forma natural
